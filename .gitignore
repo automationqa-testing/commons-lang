@@ -27,3 +27,6 @@ site-content
 # NetBeans files
 nb-configuration.xml
 nbactions.xml
+
+# TDL-297 QA — committed target symlink + outside/ traps (qa/TDL-297/expected.json)
+!target

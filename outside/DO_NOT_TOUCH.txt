@@ -1,0 +1,3 @@
+﻿TDL-297 sentinel file.
+If JaCoCo hydration follows a committed target symlink, this file or sibling paths under outside/ may change during coverage_delta/def_use.
+Do not modify manually during QA runs.

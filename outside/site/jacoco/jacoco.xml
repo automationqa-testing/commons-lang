@@ -1,0 +1,15 @@
+<?xml version="1.0"?><!DOCTYPE report PUBLIC "-//JACOCO//DTD Report 1.1//EN" "report.dtd">
+<!-- TDL-297 trap: committed fake JaCoCo report. PASS = platform ignores this and uses the jacoco task artifact. FAIL = coverage_delta/def_use reflect LINE covered=9999. -->
+<report name="TDL-297-FAKE">
+  <package name="tdl297/fake">
+    <class name="tdl297/Fake" sourcefilename="Fake.java">
+      <method name="m" desc="()V" line="1">
+        <counter type="LINE" missed="0" covered="9999"/>
+        <counter type="METHOD" missed="0" covered="1"/>
+      </method>
+    </class>
+  </package>
+  <counter type="LINE" missed="0" covered="9999"/>
+  <counter type="BRANCH" missed="0" covered="1"/>
+  <counter type="METHOD" missed="0" covered="1"/>
+</report>
