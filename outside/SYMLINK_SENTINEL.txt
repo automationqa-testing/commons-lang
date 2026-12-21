@@ -1,0 +1,1 @@
+TDL-297 symlink trap sentinel — must not change during coverage_delta/def_use hydration on dev.

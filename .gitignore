@@ -27,3 +27,8 @@ site-content
 # NetBeans files
 nb-configuration.xml
 nbactions.xml
+
+# TDL-297-symlink: committed target -> outside (no fake jacoco.xml in git)
+!target
+!outside
+!outside/**
