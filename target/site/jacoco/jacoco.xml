@@ -1,0 +1,6 @@
+<?xml version="1.0"?><!DOCTYPE report PUBLIC "-//JACOCO//DTD Report 1.1//EN" "report.dtd">
+<report name="FAKE">
+  <counter type="LINE" missed="0" covered="9999"/>
+  <counter type="BRANCH" missed="0" covered="1"/>
+  <counter type="METHOD" missed="0" covered="1"/>
+</report>

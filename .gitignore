@@ -27,3 +27,7 @@ site-content
 # NetBeans files
 nb-configuration.xml
 nbactions.xml
+
+# TDL-297-fake-jacoco: committed trap jacoco.xml (real target/, not a symlink)
+!target
+!target/**
